@@ -34,7 +34,7 @@ Sitewalk crawls your site the way a search engine bot does and gives you the tec
 | Setup | None. Open the app, ask for an audit | Docker, one command: `./setup.sh` |
 | Checks | 200+ in 18 groups | 30+ |
 | Cost | Free to start, 5 audits a month | Free forever, MIT licence |
-| Pages per audit | 50 without a confirmed email, 500 with one | No cap, your machine |
+| Pages per audit | Up to 500 after you sign in. Without signing in, 1 audit a day of up to 50 pages | No cap, your machine |
 | Your data | Report links, CSV and PDF | Never leaves your machine |
 | Best for | Site owners, freelancers, agencies | Developers who want to run it themselves |
 
@@ -52,7 +52,7 @@ Other things people ask it:
 - `Find broken links, redirect chains and duplicate titles`
 - `Is a noindex tag or robots.txt keeping my pages out of search?`
 - `Is my site ready for AI search? Check llms.txt and AI crawler access`
-- `Monitor yoursite.com and tell me if something breaks`
+- `Monitor yoursite.com`
 
 ## What you get
 
@@ -60,7 +60,7 @@ Other things people ask it:
 - A plain-English fix for each problem, so you can act on it or hand it to a developer.
 - A web report, plus PDF and CSV downloads.
 - Checks for broken links and redirect chains, titles and meta descriptions, canonicals and noindex, hreflang, sitemaps, structured data, images, security headers, page speed and AI-search readiness.
-- Monthly monitoring of a site you have audited, with an email only when something changes.
+- SEO monitoring: Sitewalk checks your site again on a schedule and emails you when a new serious problem appears. Free monitoring covers the home page of 1 site, once a month.
 - Politeness built in: it reads robots.txt, identifies itself as SitewalkBot, and keeps a slow pace.
 
 Not covered: backlinks, keyword rankings, Google Search Console or analytics data.
