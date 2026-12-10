@@ -10,11 +10,11 @@
 
 <p>
 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ac47963cb448191a5b1757e0682bd6a"><img alt="Use Sitewalk in ChatGPT" src="https://img.shields.io/badge/Use%20Sitewalk%20in%20ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white"></a>
-<a href="#set-it-up-on-your-machine"><img alt="Self-host with Docker" src="https://img.shields.io/badge/Self--host%20with%20Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"></a>
+<a href="#self-host-it"><img alt="Self-host with Docker" src="https://img.shields.io/badge/Self--host%20with%20Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"></a>
 <a href="https://sitewalkseo.com/"><img alt="Website" src="https://img.shields.io/badge/sitewalkseo.com-111827?style=for-the-badge"></a>
 </p>
 <p>
-<a href="#what-is-the-chatgpt-app"><img alt="ChatGPT or self-host?" src="https://img.shields.io/badge/ChatGPT%20or%20self--host%3F-6B7280?style=flat-square"></a>
+<a href="#two-ways-to-use-it"><img alt="ChatGPT or self-host?" src="https://img.shields.io/badge/ChatGPT%20or%20self--host%3F-6B7280?style=flat-square"></a>
 <a href="#what-is-mcp"><img alt="What is MCP?" src="https://img.shields.io/badge/What%20is%20MCP%3F-6B7280?style=flat-square"></a>
 <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-blue?style=flat-square"></a>
 <a href="https://github.com/adityaarsharma/sitewalk/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/adityaarsharma/sitewalk?style=flat-square&color=brightgreen"></a>
@@ -74,6 +74,27 @@ Not covered: backlinks, keyword rankings, Google Search Console or analytics dat
 **Does it work on any website?** Any public website, within robots.txt. A site that blocks crawlers will say so in the report.
 
 **How long does an audit take?** A small site usually takes a few minutes, a 500-page audit 20 to 60 minutes. It keeps running if you close the chat, and you get an email when it is done.
+
+## Free SEO tools and fix guides
+
+Check one thing across a whole site:
+
+- [Broken link checker](https://sitewalkseo.com/broken-link-checker/): find every broken link, and the page it sits on
+- [Redirect checker](https://sitewalkseo.com/redirect-checker/): find redirect chains and loops
+- [SEO crawler](https://sitewalkseo.com/seo-crawler/): crawl a website from ChatGPT
+- [Pre-launch SEO check](https://sitewalkseo.com/pre-launch-seo-check/): catch problems before a launch or migration
+- [Free Screaming Frog alternatives](https://sitewalkseo.com/alternatives/free-screaming-frog/): 7 crawlers compared, with prices
+
+Fix a problem the audit found:
+
+- [Meta description length: what to aim for](https://sitewalkseo.com/guides/title-and-meta-description-length/)
+- [Too many redirects: fix redirect chains and loops](https://sitewalkseo.com/guides/redirect-chains-loops/)
+- [Broken internal links: how to find and fix them](https://sitewalkseo.com/guides/broken-internal-links/)
+- [Canonical tags: how to check and fix them](https://sitewalkseo.com/guides/canonical-tags/)
+- [AI crawlers and robots.txt: what to allow and block](https://sitewalkseo.com/guides/ai-crawlers-robots-txt/)
+- [Content Security Policy header: check it and add one](https://sitewalkseo.com/guides/csp-header/)
+
+[All technical SEO guides](https://sitewalkseo.com/guides/)
 
 ## A free, open-source Screaming Frog alternative
 
