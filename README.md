@@ -27,6 +27,14 @@
 
 Sitewalk crawls your site the way a search engine bot does and gives you the technical SEO problems ranked by impact, each with a plain fix, a site health score out of 100, and a report you can send to a client or developer.
 
+## See how it works (90 seconds)
+
+<a href="https://youtu.be/1Nn6IZ6MqzY"><img src="https://i.ytimg.com/vi/1Nn6IZ6MqzY/maxresdefault.jpg" alt="Video: how to run an SEO audit inside ChatGPT with Sitewalk" width="640"></a>
+
+[Watch on YouTube](https://youtu.be/1Nn6IZ6MqzY): this is how the whole thing works, from asking ChatGPT to reading the report and turning on monitoring.
+
+Want to build on this with me, or bring it to your own audience? I would love to collaborate. [Open an issue](https://github.com/adityaarsharma/sitewalk/issues) or write to contact@sitewalkseo.com.
+
 ## Two ways to use it
 
 | | **In ChatGPT** (hosted) | **Self-hosted** (this repository) |
