@@ -4,9 +4,9 @@
   "title": "Sitewalk: SEO Audit & Site Crawler",
   "description": "Self-hosted technical SEO audit MCP server. 30+ checks, WAF detection, PDF and CSV reports. Powered by LibreCrawl.",
   "version": "2.4.0",
-  "websiteUrl": "https://github.com/adityaarsharma/sitewalk",
+  "websiteUrl": "https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp",
   "repository": {
-    "url": "https://github.com/adityaarsharma/sitewalk",
+    "url": "https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp",
     "source": "github"
   }
 }

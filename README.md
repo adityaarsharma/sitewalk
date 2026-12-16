@@ -17,7 +17,7 @@
 <a href="#two-ways-to-use-it"><img alt="ChatGPT or self-host?" src="https://img.shields.io/badge/ChatGPT%20or%20self--host%3F-6B7280?style=flat-square"></a>
 <a href="#what-is-mcp"><img alt="What is MCP?" src="https://img.shields.io/badge/What%20is%20MCP%3F-6B7280?style=flat-square"></a>
 <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-blue?style=flat-square"></a>
-<a href="https://github.com/adityaarsharma/sitewalk/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/adityaarsharma/sitewalk?style=flat-square&color=brightgreen"></a>
+<a href="https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp?style=flat-square&color=brightgreen"></a>
 <a href="https://github.com/PhialsBasement/LibreCrawl"><img alt="Powered by LibreCrawl" src="https://img.shields.io/badge/powered%20by-LibreCrawl-7C3AED?style=flat-square"></a>
 </p>
 
@@ -33,7 +33,7 @@ Sitewalk crawls your site the way a search engine bot does and gives you the tec
 
 [Watch on YouTube](https://youtu.be/1Nn6IZ6MqzY): this is how the whole thing works, from asking ChatGPT to reading the report and turning on monitoring.
 
-Want to build on this with me, or bring it to your own audience? I would love to collaborate. [Open an issue](https://github.com/adityaarsharma/sitewalk/issues) or write to contact@sitewalkseo.com.
+Want to build on this with me, or bring it to your own audience? I would love to collaborate. [Open an issue](https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp/issues) or write to contact@sitewalkseo.com.
 
 ## Two ways to use it
 
@@ -119,8 +119,8 @@ MCP (Model Context Protocol) is an open standard that lets an AI assistant call 
 You need [Docker](https://docs.docker.com/get-docker/) running. Then:
 
 ```bash
-git clone https://github.com/adityaarsharma/sitewalk.git
-cd sitewalk
+git clone https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp.git
+cd technical-seo-audit-and-site-monitoring-mcp
 ./setup.sh
 ```
 
@@ -176,7 +176,7 @@ Then ask: `Audit https://yoursite.com for technical SEO problems`.
 
 ## Releases
 
-Every change to the code that lands on `main` is tested and published as a new [GitHub release](https://github.com/adityaarsharma/sitewalk/releases) automatically. Update with `./setup.sh --update`.
+Every change to the code that lands on `main` is tested and published as a new [GitHub release](https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp/releases) automatically. Update with `./setup.sh --update`.
 
 ## Licence and credits
 
