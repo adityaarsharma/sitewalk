@@ -4,7 +4,7 @@
 
 <img src="docs/assets/sitewalk-logo.png" alt="Sitewalk logo" width="96" height="96">
 
-# Sitewalk: SEO audit in ChatGPT, and the open-source technical SEO audit server
+# Sitewalk: Technical SEO Audit & Monitoring for AI Agents (Claude, ChatGPT)
 
 **Ask ChatGPT to audit your website. Find what is broken, what to fix first, and how, in about a minute of your time.**
 
