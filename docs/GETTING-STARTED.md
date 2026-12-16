@@ -21,8 +21,8 @@ The server is a thin MCP wrapper (`server.py`) that drives a separate **LibreCra
 The fastest path. Needs Docker running.
 
 ```bash
-git clone https://github.com/adityaarsharma/sitewalk.git
-cd sitewalk
+git clone https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp.git
+cd technical-seo-audit-and-site-monitoring-mcp
 ./setup.sh
 ```
 
@@ -33,8 +33,8 @@ It checks Docker and port 5081, asks one optional question (a Google PageSpeed k
 Best for self-hosting or a VPS. Brings up the LibreCrawl engine **and** the MCP together, health-gated, in one command.
 
 ```bash
-git clone https://github.com/adityaarsharma/sitewalk.git
-cd sitewalk
+git clone https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp.git
+cd technical-seo-audit-and-site-monitoring-mcp
 docker compose up --build
 ```
 
@@ -50,8 +50,8 @@ Stop with `docker compose down` (add `-v` to also drop the shared data volume).
 Python 3.10+, plus a LibreCrawl backend you run yourself (the Docker path above is the easiest way to get one).
 
 ```bash
-git clone https://github.com/adityaarsharma/sitewalk.git
-cd sitewalk
+git clone https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp.git
+cd technical-seo-audit-and-site-monitoring-mcp
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 LIBRECRAWL_URL=http://127.0.0.1:5080 python server.py
@@ -96,7 +96,7 @@ Run the server in stdio mode by launching it directly, with `MCP_TRANSPORT=stdio
   "mcpServers": {
     "sitewalk": {
       "command": "python",
-      "args": ["/absolute/path/to/sitewalk/server.py"],
+      "args": ["/absolute/path/to/technical-seo-audit-and-site-monitoring-mcp/server.py"],
       "env": {
         "MCP_TRANSPORT": "stdio",
         "LIBRECRAWL_URL": "http://127.0.0.1:5080"

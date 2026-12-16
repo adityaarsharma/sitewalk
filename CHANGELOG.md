@@ -26,7 +26,7 @@ Built, switched off until a decision exists:
 
 ### Added
 - Sitewalk plugin for Claude Code and Cursor (`plugins/sitewalk/`). It connects the hosted Sitewalk server at `https://audit.adityaarsharma.com/mcp` and ships the `seo-growth` skill plus `seo-growth-agent`: audit, rank the fixes by impact, write a stack-specific fix plan, re-check after you ship.
-- Marketplace manifests for Claude Code (`.claude-plugin/marketplace.json`) and Cursor (`.cursor-plugin/marketplace.json`). Install with `/plugin marketplace add adityaarsharma/sitewalk`.
+- Marketplace manifests for Claude Code (`.claude-plugin/marketplace.json`) and Cursor (`.cursor-plugin/marketplace.json`). Install with `/plugin marketplace add adityaarsharma/technical-seo-audit-and-site-monitoring-mcp`.
 - README: the ChatGPT plugin link, hosted connection steps for Cursor, Claude Code and any MCP client, and a hosted vs self-hosted comparison.
 
 ### Changed
